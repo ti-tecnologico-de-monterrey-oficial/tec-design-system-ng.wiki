@@ -1,3 +1,112 @@
+# Versión 1.0.1
+
+### Nuevos componentes:
+
+#### [Grades](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-grades--documentation)
+
+##### Inputs
+- grades
+
+##### Outputs
+- closeGrades
+
+---
+
+#### [Access to external link](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-external-link--documentation)
+
+##### Inputs
+- title
+- subtitle
+
+##### Outputs
+- onClose
+- menuEvent
+- footerEvent
+
+---
+
+#### [Account statement](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-account-statement--documentation)
+
+##### Inputs
+- title
+- progressCircleTitle
+- labelPrimary
+- labelSecondary
+- totalCount
+- counter
+- progressTitle
+- formatDates
+- paymentDeadline
+- cutOffDate
+- paymentDeadlineLabel
+- cutOffDateLabel
+- payButtonLabel
+- backButtonLabel
+- modalTitle
+- modalSubtitle
+- modalRestLabel
+- modalOtherAmountLabel
+- modalPrimaryButtonLabel
+- errorMessage
+
+##### Outputs
+- closeEvent
+- backEvent
+- payEvent
+
+---
+
+#### [Web templates](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-web-templates--documentation)
+
+##### Inputs
+- isFullScreen
+- titleScreen
+- subTitleScreen
+- 
+- 
+- 
+
+##### Outputs
+- closeEvent
+- backEvent
+- payEvent
+
+ = input<boolean>(false);
+  = input<string>();
+  = input<string>();
+  template = input<IBmbTemplateName>('full-width-card');
+  titleMainSlot = input<string>();
+  titleAsideSlot = input<string>();
+
+  // top bar inputs
+  topBarPositionButtonMenu = input<IPositionButtonMenu>('left');
+  topBarUserInformation = input<IUserInformation | null>(null);
+  topBarHasLogoutButton = input<boolean>(true);
+  topBarImage = input<string>('assets/images/tec-logo.svg');
+  topBarMobileImage = input<string>('assets/images/tec-logo-mob.svg');
+  topBarAppName = input<string>('');
+  topBarAppSubTitle = input<string>('');
+  topBarShowLang = input<boolean>(false);
+  topBarLang = input<string>('es');
+  topBarMitec = input<boolean>(false);
+  topBarAssignmentNotification = input<number>(0);
+  topBarAlertNotification = input<number>(0);
+
+  topBarLogOut = output<any>();
+  topBarOnLangChange = output<string>();
+
+  // side bar inputs
+  sideBarElements = input<SidebarElement[][]>([]);
+  sideBarTitle = input<string>('');
+
+---
+Componentes actualizados:
+#### [Toast](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-toast--documentation)
+#### [Modal](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-modal--documentation)
+#### [Badge](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-badge--documentation)
+#### [Drawer overlay](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-drawer-overlay--documentation)
+---
+
 # Versión 0.6.0
 
 ### Nuevos componentes:
