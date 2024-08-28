@@ -62,49 +62,54 @@
 - isFullScreen
 - titleScreen
 - subTitleScreen
-- 
-- 
-- 
+- template
+- titleMainSlot
+- titleAsideSlot
+- topBarPositionButtonMenu
+- topBarHasLogoutButton
+- topBarUserInformation
+- topBarImage
+- topBarMobileImage
+- topBarAppName
+- topBarAppSubTitle
+- topBarShowLang
+- topBarLang
+- topBarMitec
+- topBarAssignmentNotification
+- topBarAlertNotification
+- sideBarTitle
+- sideBarElements
 
 ##### Outputs
-- closeEvent
-- backEvent
-- payEvent
-
- = input<boolean>(false);
-  = input<string>();
-  = input<string>();
-  template = input<IBmbTemplateName>('full-width-card');
-  titleMainSlot = input<string>();
-  titleAsideSlot = input<string>();
-
-  // top bar inputs
-  topBarPositionButtonMenu = input<IPositionButtonMenu>('left');
-  topBarUserInformation = input<IUserInformation | null>(null);
-  topBarHasLogoutButton = input<boolean>(true);
-  topBarImage = input<string>('assets/images/tec-logo.svg');
-  topBarMobileImage = input<string>('assets/images/tec-logo-mob.svg');
-  topBarAppName = input<string>('');
-  topBarAppSubTitle = input<string>('');
-  topBarShowLang = input<boolean>(false);
-  topBarLang = input<string>('es');
-  topBarMitec = input<boolean>(false);
-  topBarAssignmentNotification = input<number>(0);
-  topBarAlertNotification = input<number>(0);
-
-  topBarLogOut = output<any>();
-  topBarOnLangChange = output<string>();
-
-  // side bar inputs
-  sideBarElements = input<SidebarElement[][]>([]);
-  sideBarTitle = input<string>('');
+- topBarLogOut
+- topBarOnLangChange
 
 ---
-Componentes actualizados:
+
+### Componentes actualizados:
+
 #### [Toast](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-toast--documentation)
+
+Se agregaron nuevas opciones para la propiedad `appearance`.
+
+---
+
 #### [Modal](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-modal--documentation)
+
+Se agregaron nuevas opciones para la propiedad `type` y se agregó la posibilidad de ocultar todos los botones del modal por medio de la propiedad `hidePrimaryButton`.
+
+---
+
 #### [Badge](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-badge--documentation)
+
+Se actualizaron los estilos y se agregó la propiedad `rounded`.
+
+---
+
 #### [Drawer overlay](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-drawer-overlay--documentation)
+
+Se actualizó la implementación del componente.
+
 ---
 
 # Versión 0.6.0
