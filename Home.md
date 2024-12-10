@@ -1,6 +1,6 @@
-# La versión 0.6.0 está aquí 
+# La versión 1.2.2 está aquí 
 
-La actualización cuenta con 4 nuevos componente y 12 componentes actualizados, puedes ver todos los cambios aquí: [v0.6.0](https://github.com/ti-tecnologico-de-monterrey-oficial/tec-design-system-ng/wiki/What's-new).
+La actualización cuenta con 2 nuevos componente y 5 componentes actualizados, puedes ver todos los cambios aquí: [v1.2.2](https://github.com/ti-tecnologico-de-monterrey-oficial/tec-design-system-ng/wiki/What's-new).
 
 ---
 
