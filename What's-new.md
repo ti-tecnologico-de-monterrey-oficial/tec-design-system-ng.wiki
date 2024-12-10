@@ -1,3 +1,36 @@
+# Versión 1.2.2
+
+### Nuevos componentes:
+
+#### [iframe](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-iframe--documentation)
+
+#### [Portal](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-portal--documentation)
+
+
+### Componentes actualizados:
+
+#### [Toast](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-toast--documentation)
+
+**BREAKING CHANGES** ahora la implementación es contenido estático, si se quiere un comportamiento similar a la anterior versión se debe utilizar el componente `Portal`.
+
+#### [Multi dot paginator](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-multi-dot-paginator--documentation)
+
+Corrección de estilos.
+
+#### [Tabs](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-tabs--documentation)
+
+Corrección del scroll horizontal.
+
+#### [Button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-button--documentation)
+
+Se corrigieron estilos de la altura.
+
+#### [Dropdown](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-dropdown--documentation)
+
+Se agrego la opción que las opciones sean objetos
+
+---
+
 # Versión 1.0.1
 
 ### Nuevos componentes:
