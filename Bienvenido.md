@@ -2,7 +2,7 @@
 
 > El framework de diseño Bamboo ofrece a los desarrolladores las herramientas indispensables para potenciar la eficiencia en el desarrollo de productos, permitiéndoles crear más en menos tiempo y liberándolos de la monótona tarea de construir componentes básicos repetitivos.
 
-**Este sistema se desarrolló con Angular CLI version 17.0.7.**
+**Este sistema se desarrolló con Angular CLI version 18.**
 
 ## Requisitos básicos para instalar el paquete de Bamboo en tu ambiente local:
 
