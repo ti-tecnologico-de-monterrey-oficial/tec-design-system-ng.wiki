@@ -1,3 +1,59 @@
+# Versión 1.2.4
+
+### Nuevos componentes:
+
+#### [List group](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-listsgroup-list-group--documentation)
+#### [List group item](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-listsgroup-list-group-item--documentation)
+
+### Componentes actualizados:
+
+#### [Grades micro](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-grades-micro--documentation)
+
+Se agrego la vista micro para el componente de `Grades`.
+
+#### [Breadcrumb](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-breadcrumb--documentation)
+
+Se actualizaron los estilos para acoplarse al nuevo diseño.
+
+#### [Checkbox](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-checkbox--documentation)
+
+Se actualizaron los estilos.
+
+#### [Timestream](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-timestream--documentation)
+
+Se agregó la vista micro.
+
+#### [Student activity card](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-student-activity-card--documentation) 
+
+**BREAKING CHANGES** Se actualizaron los estilos para acoplarse al nuevo diseño.
+
+#### [Tabs](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-tabs--documentation)
+
+Se actualizaron los estilos.
+
+#### [Input](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-input--documentation)
+
+  - Ahora puedes mostrar u ocultar el contenido del campo.
+  - Se da soporte para múltiples mensajes de error
+  - Copiar el contenido del campo
+
+#### [Dropdown](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-dropdown--documentation)
+
+**BREAKING CHANGES** Se actualizaron los estilos y los tipos para acoplarse al nuevo diseño
+
+### Animaciones y transiciones
+
+Se agregaron algunas transiciones para los componentes:
+
+- Card button
+- Fab
+- Input
+- Loader
+- Modal
+- Switch
+
+---
+
 # Versión 1.2.2
 
 ### Nuevos componentes:
