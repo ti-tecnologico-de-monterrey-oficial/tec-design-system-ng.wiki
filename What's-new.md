@@ -1,3 +1,22 @@
+# Versión 1.2.5
+
+### Nuevos componentes:
+
+#### [Mitec logo animation](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-mitec-logo-animation--documentation)
+#### [Simple header](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-simple-header--documentation)
+#### [Mitec home](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-home-mitec-mobile--documentation)
+#### [Login](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-login--documentation)
+#### [Profile](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-profile--documentation)
+#### [User profile](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-user-profile--documentation)
+
+### Componentes actualizados:
+
+#### [Badge](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-badge--documentation)
+
+Se corrigieron estilos para el componente `Badge`.
+
+---
+
 # Versión 1.2.4
 
 ### Nuevos componentes:
