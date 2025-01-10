@@ -1,3 +1,43 @@
+# Versión 1.2.6
+
+### Nuevos componentes:
+
+### Componentes actualizados:
+
+#### [Tooltip](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-tooltip--documentation)
+
+Se corrigieron estilos para las posiciones del `tooltip`.
+
+#### [Button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-button--documentation)
+
+Se corrigieron estilos.
+
+#### [Tabs](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-tabs--documentation)
+
+Se corrigieron estilos.
+
+#### [Button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-button--documentation)
+
+Se corrigieron estilos.
+
+#### [Badge](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-badge--documentation)
+
+Se corrigieron estilos.
+
+#### [Checkbox](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-checkbox--documentation)
+
+Se corrigieron estilos.
+
+#### [Top bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-top-bar--documentation)
+
+Se agregó un evento llamado `userProfileClick`
+
+#### [Input](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-input--documentation)
+
+Se corrigieron estilos.
+
+---
+
 # Versión 1.2.5
 
 ### Nuevos componentes:
