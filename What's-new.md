@@ -1,3 +1,83 @@
+# Versión 1.2.7
+
+### Nuevos componentes:
+
+### Componentes actualizados:
+
+#### [Accordion](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-accordion--documentation)
+
+Mejora de accesibilidad
+
+#### [Advertisement Card](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-advertisement-card--documentation)
+
+Mejora de accesibilidad
+
+#### [Card Button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-card-button--documentation)
+
+Mejora de accesibilidad
+
+#### [Checkbox](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-checkbox--documentation)
+
+Corrección de estilos
+
+#### [Chevron Title Selector](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-chevron-title-selector--documentation)
+
+Mejora de accesibilidad
+
+#### [Container Button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-container-button--documentation)
+
+Mejora de accesibilidad
+
+#### [Dropdown](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-dropdown--documentation)
+
+Ahora se cierra el dropdown si se hace click fuera del dropdown
+
+#### [Access to external link](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-access-to-external-link--documentation)
+
+Mejora de accesibilidad
+
+#### [Filter card](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-filter-card--documentation)
+
+Mejora de accesibilidad
+
+#### [Focus Element](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-focus-element--documentation)
+
+Mejora de accesibilidad
+
+#### [Grades](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-grades--documentation)
+
+Mejora de accesibilidad
+
+#### [Header Mobile](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-header-mobile--documentation)
+
+Mejora de accesibilidad
+
+#### [Home Section](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-home-section--documentation)
+
+Mejora de accesibilidad
+
+#### [Inner Header Mobile](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-inner-header-mobile--documentation)
+
+Mejora de accesibilidad
+
+#### [Input](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-input--documentation)
+
+Se actualizaron estilos evitando el salto entre estados
+
+#### [Interactive Icon](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-interactive-icon--documentation)
+
+Mejora de accesibilidad
+
+#### [Profile](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-profile--documentation)
+
+Mejora de accesibilidad
+
+#### [Progress Bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-progress-bar--documentation)
+
+Mejora de accesibilidad
+
+---
+
 # Versión 1.2.6
 
 ### Nuevos componentes:
