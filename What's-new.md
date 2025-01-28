@@ -1,3 +1,75 @@
+# Versión 1.2.8
+
+### Nuevos componentes:
+
+- [Bookmark](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-bookmark--documentation)
+- [Server table](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-server-table--documentation)
+- Micro CSS
+
+### Componentes actualizados:
+
+#### [Button group](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-button-group--documentation)
+
+Actualización de estilos
+
+#### [Button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-button--documentation)
+
+Ahora el evento active no se ve afectado por el color del fondo
+
+#### [Grades](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-grades--documentation)
+
+Mejora de performance
+
+#### [Badge](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-badge--documentation)
+
+Actualización de estilos
+
+#### [Bottom navigation bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-bottom-navigation-bar--documentation)
+
+Actualización de estilos
+
+#### [Card button](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-card-button--documentation)
+
+Mejora de performance
+
+#### [Dot paginator](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-dot-paginator--documentation)
+
+Se actualizo la documentación
+
+#### [Dropdown menu](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-dropdown-menu--documentation)
+
+Actualización de estilos
+
+#### [Header section](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-home-section--documentation)
+
+Actualización de estilos
+
+#### [Icon](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-icon--documentation)
+
+Actualización de estilos
+
+#### [Input](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-input--documentation)
+
+Actualización de estilos
+
+#### [Sidebar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-sidebar--documentation)
+
+Mejora de performance
+
+#### [Text link](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-text-link--documentation)
+
+Actualización de estilos
+
+#### [Timestream](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-timestream--documentation)
+
+Mejora de performance
+
+#### [Top bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-top-bar--documentation)
+
+Se soluciono el problema del botón de cerrar sesión 
+
+---
+
 # Versión 1.2.7
 
 ### Nuevos componentes:
