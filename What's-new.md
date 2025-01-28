@@ -2,7 +2,7 @@
 
 ## Error en los íconos
 
-Para corregir el problema de visualización de los íconos es necesario incluir `@import "material-symbols";` en el archivo `styles.scss` o en tu archivo de estilos globales.
+Para corregir el problema de visualización de los íconos es necesario incluir `@import "material-symbols";` en el archivo `src/styles.scss` o en tu archivo de estilos globales.
 
 # Versión 1.2.8
 
