@@ -1,3 +1,69 @@
+# Versión 1.2.8
+
+### Nuevos componentes:
+
+- [Text editor](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-text-editor--documentation)
+
+### Componentes actualizados:
+
+#### [Advertisement Card](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-advertisement-card--documentation)
+
+Se agregaron nuevas variantes de color
+
+#### [Badge](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-badge--documentation)
+
+Se agregaron nuevas variantes de color
+
+#### [Bottom Navigation Bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-bottom-navigation-bar--documentation)
+
+Se ajusto la implementación al diseño
+
+#### [Chat Bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-chat-bar--documentation)
+
+Se actualizó la implementación
+
+#### [Chevron Title Selector](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-chevron-title-selector--documentation)
+
+Refactorización de código
+
+#### [Access to external link](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-access-to-external-link--documentation)
+
+Se ajusto la implementación al diseño
+
+#### [Home card](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-home-card--documentation)
+
+Se ajusto la implementación al diseño
+
+#### [Interactive icon](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-interactive-icon--documentation)
+
+Refactorización de código y se agregaron nuevas variantes de color
+
+#### [Invoice](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-invoice--documentation)
+
+Ahora permite cambiar el estilo de los badge
+
+#### [Modal](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-modal--documentation)
+
+Refactorización de código y se ajusto la implementación al diseño
+
+#### [Push notification](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-push-notification--documentation)
+
+Se agregaron nuevas variantes de color
+
+#### [Tags](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-tag--documentation)
+
+Se agregaron nuevas variantes de color
+
+#### [Toast](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/micro-componentes-toast--documentation)
+
+Se agregaron nuevas variantes de color
+
+#### [Top bar](https://develop--65c3b4d1f966b98bb1f4e774.chromatic.com/?path=/docs/macro-componentes-top-bar--documentation)
+
+Refactorización de código y se ajusto la implementación al diseño
+
+---
+
 # Versión 1.2.9
 
 ## Error en los íconos
