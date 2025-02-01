@@ -1,4 +1,4 @@
-# Versión 1.2.8
+# Versión 1.2.10
 
 ### Nuevos componentes:
 
