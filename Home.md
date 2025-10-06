@@ -47,12 +47,6 @@ En esta versión, el equipo colaboró para fortalecer la experiencia de la perso
 
 ---
 
-# La versión 1.2.5 está aquí 
-
-La actualización cuenta con 6 nuevos componente y 1 componente actualizado, puedes ver todos los cambios aquí: [v1.2.5](https://github.com/ti-tecnologico-de-monterrey-oficial/tec-design-system-ng/wiki/What's-new).
-
----
-
 ## Dependencias
 
 Habrá un cambio importante en las dependencias en Bamboo:
