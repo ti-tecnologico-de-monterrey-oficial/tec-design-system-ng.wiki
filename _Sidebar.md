@@ -1,3 +1,10 @@
+# 📋 Índice
+
+- [[Home]]
+- [[Bienvenido]]
+- [[Migración del Notification card a la versión 1.5.0]]
+- [[What's new]]
+
 ## 📦 Componentes
 
 - [Bmb Academic Progress](bmb-academic-progress)
