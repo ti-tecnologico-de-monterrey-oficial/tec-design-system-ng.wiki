@@ -93,6 +93,12 @@
 
 ## 📐 Directivas de Bamboo
 - [Accordion](Directive-bmb-accordion)
+- [Button](Directive-bmb-button)
+- [Button Group](Directive-bmb-button-group)
+- [Input States](Directive-bmb-input-states)
+- [Layout](Directive-bmb-layout)
+- [Layout Grid](Directive-bmb-layout-grid)
+- [Vertical Layout](Directive-bmb-vertical-layout)
 
 ## 🛠️ Servicios de Bamboo
 - [User](Service-user)
