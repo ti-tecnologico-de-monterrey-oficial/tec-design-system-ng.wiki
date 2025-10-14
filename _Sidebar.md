@@ -1,11 +1,9 @@
+# 📋 Índice
 
-## 📋 Índice
-
-- [[Inicio]]
-- [[Guía de instalación]]
-- [[Uso básico]]
-- [[API]]
-- [[Contribuir]]
+- [[Wiki]]
+- [[Bienvenido]]
+- [[Migración del Notification card a la versión 1.5.0]]
+- [[What's new]]
 
 ## 📦 Componentes
 
