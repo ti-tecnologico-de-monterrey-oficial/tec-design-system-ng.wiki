@@ -1,6 +1,6 @@
 # 📋 Índice
 
-- [[Wiki]]
+- [[Home]]
 - [[Bienvenido]]
 - [[Migración del Notification card a la versión 1.5.0]]
 - [[What's new]]
