@@ -1,138 +1,53 @@
-# Accordion
+# BmbAccordionControlDirective
 
-The `BmbAccordionComponent` is a standalone Angular component designed to create accessible and customizable accordion elements. It provides flexibility in styling, behavior, and content, making it suitable for various use cases.
+## Descripción general
+
+`BmbAccordionControlDirective` es una directiva standalone de Angular que permite controlar el estado de expansión y activación de múltiples componentes `BmbAccordionComponent` agrupados. Facilita la gestión centralizada de la apertura/cierre de los acordeones, soportando tanto control interno como externo mediante el parámetro `accordionStates`. Permite que solo un acordeón esté abierto a la vez y sincroniza el estado visual y funcional de todos los acordeones hijos.
 
 ---
 
-## Selector
+## Props / Parámetros
+
+| Propiedad         | Tipo                         | Descripción                                                        | Valor por defecto | Obligatorio |
+|-------------------|-----------------------------|--------------------------------------------------------------------|-------------------|-------------|
+| `accordionStates` | `{ [id: string]: boolean }`  | Objeto externo para controlar el estado expandido/colapsado de cada acordeón por su ID | `undefined`       | No          |
+
+---
+
+## Ejemplo de uso
 
 ```html
-<bmb-accordion></bmb-accordion>
+<div bmbAccordionControl [accordionStates]="states">
+  <bmb-accordion [accordionId]="'panel1'">Contenido 1</bmb-accordion>
+  <bmb-accordion [accordionId]="'panel2'">Contenido 2</bmb-accordion>
+  <bmb-accordion [accordionId]="'panel3'">Contenido 3</bmb-accordion>
+</div>
+```
+
+```typescript
+states = {
+  panel1: true,
+  panel2: false,
+  panel3: false,
+};
 ```
 
 ---
 
-## Inputs
+## Dependencias
 
-The component accepts the following inputs to customize its behavior and appearance:
-
-| Input            | Type       | Default      | Description                                     |                                                          |
-| ---------------- | ---------- | ------------ | ----------------------------------------------- | -------------------------------------------------------- |
-| `borderRadius`   | `SizeNames | SizeNames[]` | `'m'`                                           | Defines the border radius of the accordion.              |
-| `margin`         | `SizeNames | SizeNames[]` | `'m'`                                           | Sets the margin around the accordion.                    |
-| `paddingHeader`  | `SizeNames | SizeNames[]` | `'m'`                                           | Sets the padding for the accordion header.               |
-| `paddingContent` | `SizeNames | SizeNames[]` | `'m'`                                           | Sets the padding for the accordion content.              |
-| `icon`           | `string`   | `''`         | Specifies the icon to display in the header.    |                                                          |
-| `accordionId`    | `number`   | `0`          | Unique identifier for the accordion.            |                                                          |
-| `hideToggle`     | `boolean`  | `false`      | Hides the toggle icon if set to `true`.         |                                                          |
-| `active`         | `boolean`  | `false`      | Marks the accordion as active.                  |                                                          |
-| `disabled`       | `boolean`  | `false`      | Disables the accordion, preventing interaction. |                                                          |
-| `expanded`       | `boolean   | undefined`   | `undefined`                                     | Controls whether the accordion is expanded or collapsed. |
+- `@angular/core` (Directive, ContentChildren, QueryList, AfterContentInit, Input, DoCheck, KeyValueDiffer, KeyValueDiffers, OnDestroy)
+- `rxjs` (Subscription)
+- `BmbAccordionComponent`
 
 ---
 
-## Outputs
+## Notas adicionales
 
-The component emits the following events:
-
-| Output    | Type   | Description                                   |
-| --------- | ------ | --------------------------------------------- |
-| `closed`  | `void` | Emitted when the accordion is collapsed.      |
-| `opened`  | `void` | Emitted when the accordion is expanded.       |
-| `onClick` | `void` | Emitted when the accordion header is clicked. |
+- **Accesibilidad:** Permite controlar el foco y el estado activo de los acordeones, facilitando la navegación por teclado y tecnologías asistivas.
+- **Compatibilidad:** Se integra fácilmente en cualquier template Angular y puede controlar cualquier cantidad de acordeones hijos.
+- **Rendimiento:** Utiliza `KeyValueDiffer` para detectar cambios eficientes en el objeto de estados y actualiza solo los acordeones necesarios.
+- **Personalización:** Soporta control interno (solo uno abierto a la vez) y control externo (sincronización con un objeto de estados).
+- **Buenas prácticas:** Gestiona la suscripción y desuscripción de eventos para evitar fugas de memoria y asegura la sincronización visual y funcional de los acordeones.
 
 ---
-
-## Content Projection
-
-The component supports content projection for the header and content sections using the following template references:
-
-| Template Reference    | Description                                   |
-| --------------------- | --------------------------------------------- |
-| `bmbAccordionHeader`  | Defines the content for the accordion header. |
-| `bmbAccordionContent` | Defines the content for the accordion body.   |
-
----
-
-## HTML Structure
-
-The component's template is structured as follows:
-
-```html
-<bmb-accordion
-  [borderRadius]="'m'"
-  [margin]="'m'"
-  [paddingHeader]="'m'"
-  [paddingContent]="'m'"
-  [icon]="'expand_more'"
-  [accordionId]="1"
-  [hideToggle]="false"
-  [active]="false"
-  [disabled]="false"
-  [expanded]="true"
-  (closed)="onAccordionClosed()"
-  (opened)="onAccordionOpened()"
-  (onClick)="onAccordionClicked()"
->
-  <ng-template #bmbAccordionHeader>
-    <h3>Accordion Header</h3>
-  </ng-template>
-  <ng-template #bmbAccordionContent>
-    <p>This is the content of the accordion.</p>
-  </ng-template>
-</bmb-accordion>
-```
-
----
-
-## Methods
-
-### `toggle()`
-
-Toggles the accordion's expanded or collapsed state.
-
-### `getIconToggle()`
-
-Returns the appropriate icon based on the accordion's state (`expand_more` or `expand_less`).
-
-### `onKeydown(event: KeyboardEvent)`
-
-Handles keyboard interactions (`Enter` or `Space`) to toggle the accordion.
-
----
-
-## Usage Example
-
-```html
-<bmb-accordion
-  [borderRadius]="'l'"
-  [margin]="'s'"
-  [paddingHeader]="'m'"
-  [paddingContent]="'l'"
-  [icon]="'expand_more'"
-  [accordionId]="2"
-  [hideToggle]="false"
-  [active]="true"
-  [disabled]="false"
-  [expanded]="false"
-  (closed)="onAccordionClosed()"
-  (opened)="onAccordionOpened()"
-  (onClick)="onAccordionClicked()"
->
-  <ng-template #bmbAccordionHeader>
-    <h3>Custom Header</h3>
-  </ng-template>
-  <ng-template #bmbAccordionContent>
-    <p>Custom content goes here.</p>
-  </ng-template>
-</bmb-accordion>
-```
-
----
-
-## Dependencies
-
-The component relies on the following modules and components:
-
-- `CommonModule` (Angular)
-- `BmbIconComponent` (Bamboo Design System)
