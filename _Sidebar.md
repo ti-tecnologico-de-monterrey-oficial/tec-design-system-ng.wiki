@@ -92,7 +92,7 @@
 - [Value Counter](Component-bmb-value-counter)
 
 ## 📐 Directivas de Bamboo
-- [Accordion](bmb-accordion)
+- [Accordion](Directive-bmb-accordion)
 
 ## 🛠️ Servicios de Bamboo
-- [User](user)
+- [User](Service-user)
