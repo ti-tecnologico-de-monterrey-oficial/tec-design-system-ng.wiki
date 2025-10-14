@@ -1,3 +1,12 @@
+
+## 📋 Índice
+
+- [[Inicio]]
+- [[Guía de instalación]]
+- [[Uso básico]]
+- [[API]]
+- [[Contribuir]]
+
 ## 📦 Componentes
 
 - [Bmb Academic Progress](bmb-academic-progress)
