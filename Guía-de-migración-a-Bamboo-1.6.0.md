@@ -128,7 +128,7 @@ Ejemplo de ruta de importación para TEC:
 
 Ya no es necesario importar la librería de íconos por lo que debemos remover las siguientes líneas a tu archivo de estilos globales (`src/styles.scss`) 
 
-**Angular 17 **
+**Angular 17**
 
 ```
 $material-symbols-font-path: 'material-symbols/'; 
