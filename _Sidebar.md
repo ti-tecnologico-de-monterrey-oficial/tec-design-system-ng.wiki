@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Bienvenido]]
-- [[Guía de migración a v1.6.0]]
+- [[Guía de migración a Bamboo 1.6.0]]
 - [[Migración del Notification card a la versión 1.5.0]]
 - [[What's new]]
 
