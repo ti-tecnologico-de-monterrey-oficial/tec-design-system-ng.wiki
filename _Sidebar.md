@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Bienvenido]]
+- [[Guía de migración a v1.6.0]]
 - [[Migración del Notification card a la versión 1.5.0]]
 - [[What's new]]
 
@@ -69,7 +70,6 @@
 - [Stat Counter](Component-bmb-stat-counter)
 - [Step Progress Bar](Component-bmb-step-progress-bar)
 - [Student Activity Card](Component-bmb-student-activity-card)
-- [Student Activity Selector](Component-bmb-student-activity-selector)
 - [Switch](Component-bmb-switch)
 - [Table Lite](Component-bmb-table-lite)
 - [Tables](Component-bmb-tables)
