@@ -1,5 +1,3 @@
-# Guía de migración
-
 **Angular 17 ya no está soportado** por lo que puedes seguir la siguiente guía de migración [Angular 17 a 18](https://angular.dev/update-guide?v=17.0-18.0&l=1). 
 
 Recomendamos migrar hasta Angular 20, sin embargo, debes hacerlo una versión a la vez. 
